@@ -39,6 +39,10 @@ html,body{
   background: linear-gradient(90deg, rgba(41, 173, 122, 1) 0%, rgba(61, 120, 172, 1) 100%);
 }
 
+.text-color-h3 {
+  color: white;
+}
+
 .ubl-text-gradient{
     
     color: rgb(41, 173, 122);
